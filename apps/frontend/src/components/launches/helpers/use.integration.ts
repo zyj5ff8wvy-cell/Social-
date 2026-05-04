@@ -11,6 +11,7 @@ export type IntegrationContextType = {
   value: Array<{
     content: string;
     id?: string;
+    hashtags?: string[];
     image?: Array<{
       path: string;
       id: string;
